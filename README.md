@@ -559,7 +559,16 @@ Response:
 
 如有问题或建议，请通过以下方式联系：
 - GitHub Issues: [提交问题](../../issues)
-- Email: your.email@example.com
+
+## Open Source Maintenance
+
+This repository is maintained as an open-source Transformer education and research reproduction project. See:
+
+- [Open Source Maintenance](docs/OPEN_SOURCE_MAINTENANCE.md)
+- [Contributing Guide](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [MIT License](LICENSE)
 
 ---
 
